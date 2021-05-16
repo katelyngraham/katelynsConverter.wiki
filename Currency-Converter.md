@@ -1,4 +1,4 @@
-This app is a Calculator Convertor
+This app is a Currency Convertor
 For my app I first made a quick ![design](katelynsConverter/src/app/images/Katelyn.png) of what I wanted my app to roughly look like. You can see my rough idea here:
 Although my app looks similar to my deign I made some changes, for example the tabs at the bottom lead to different pages than what I originally decided.
 
