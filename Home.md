@@ -1,6 +1,5 @@
 This app is a Calculator Convertor
-For my app I first made a quick design of what I wanted my app to roughly look like. You can see my rough idea here:
-[Design](src/app/images/Katelyn.png)
+For my app I first made a quick [design](katelynsConverter/src/app/images/Katelyn.png) of what I wanted my app to roughly look like. You can see my rough idea here:
 Although my app looks similar to my deign I made some changes, for example the tabs at the bottom lead to different pages than what I originally decided.
 
 The first page which is tab1, is a sort of home page. This is what first displays when the app is opened. This page tells you the name of the app Currency Converter. It greets you and has a small intro to what the app is about. You can then press a button to take you to the Converter page. Or if you want, like every page has, there is a 3 tabs at the bottom that take you home, the rate's page or the converter page. From this tabs bar you can access every page of the app except the results page. [homePage](katelynsConverter/src/app/images/Home.PNG)
